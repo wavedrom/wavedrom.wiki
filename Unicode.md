@@ -1,10 +1,10 @@
 #summary special characters useful for WaveDrom
 
-= Intro =
+## Intro
 
 WaveDrom supports Unicode characters for text labels. We have found some of them to be useful for diagram annotation. Just copy/paste them into your WaveJSON.
 
-= Subscripts and Superscripts =
+## Subscripts and Superscripts
 
 Unicode includes some subscripted and superscripted characters.
 
@@ -14,7 +14,7 @@ x₀ x₁ x₂ x₃ x₄ x₅ x₆ x₇ x₈ x₉ x₊ x₋ x₌ x₍ x₎ xₐ 
 
 [http://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts See Wikipedia for details]
 
-= Overline =
+## Overline
 
 Overline is still often used for negative polarity signals. Most of Unicode characters can combined with overline character: U+0305 ◌̅
 
