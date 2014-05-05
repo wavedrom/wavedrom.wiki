@@ -1,5 +1,3 @@
-#summary special characters useful for WaveDrom
-
 ## Intro
 
 WaveDrom supports Unicode characters for text labels. We have found some of them to be useful for diagram annotation. Just copy/paste them into your WaveJSON.
@@ -12,7 +10,7 @@ x⁰ x¹ x² x³ x⁴ x⁵ x⁶ x⁷ x⁸ x⁹ x⁺ x⁻ x⁼ x⁽ x⁾ xⁿ x�
 
 x₀ x₁ x₂ x₃ x₄ x₅ x₆ x₇ x₈ x₉ x₊ x₋ x₌ x₍ x₎ xₐ xₑ xₒ xₓ xₔ
 
-[http://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts See Wikipedia for details]
+[See Wikipedia for details](http://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts)
 
 ## Overline
 
@@ -32,7 +30,7 @@ k̅l̅m̅n̅o̅p̅q̅r̅s̅t̅
 
 u̅v̅w̅x̅y̅z̅
 
-[http://en.wikipedia.org/wiki/Overline Wikipedia about overline]
+[Wikipedia about overline](http://en.wikipedia.org/wiki/Overline)
 
 = Arrows =
 
@@ -40,4 +38,4 @@ u̅v̅w̅x̅y̅z̅
 
 ⇐⇒⇑⇓⇔
 
-[http://en.wikipedia.org/wiki/Arrow_(symbol) More Arrows on Wikipedia]
+[More Arrows on Wikipedia](http://en.wikipedia.org/wiki/Arrow_(symbol))
