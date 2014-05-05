@@ -1,27 +1,27 @@
-#summary How to insert WaveDrom diagram into HTML, wiki, blogs, etc.
+## Introduction
 
-= Introduction =
+[[WaveDrom]] timing diagrams can be embedded into the web pages, blogs, wiki pages.
 
-WaveDrom timing diagrams can be embedded into the web pages, blogs, wiki pages.
+## HTML pages
 
-= HTML pages =
+There are 3 steps to insert [[WaveDrom]] diagrams directly into your page:
 
-There are 2 steps to insert WaveDrom diagrams directly into your page:
+ 1) Put following line into your HTML page ```<header>``` or ```<body>```:
 
-1. Put following line into your HTML page {{{<header>}}} or {{{<body>}}}:
-{{{
+```html
 <script src="http://wavedrom.googlecode.com/svn/trunk/skins/default.js" type="text/javascript"></script>
 <script src="http://wavedrom.googlecode.com/svn/trunk/WaveDrom.js" type="text/javascript"></script>
-}}}
+```
 
-2. Set {{{onload}}} event for HTML body.
-{{{
+ 2) Set ``onload`` event for HTML body.
+
+```html
 <body onload="WaveDrom.ProcessAll()">
-}}}
+```
 
-3. Insert Put [WaveJSON] source inside HTML {{{<body>}}} wrapped with {{{<script>}}} tag:
+ 3) Insert Put [[WaveJSON]] source inside HTML ``<body>`` wrapped with ``<script>`` tag:
 
-{{{
+```html
 <script type="WaveDrom">
 { signal : [
   { name: "clk",  wave: "p......" },
@@ -29,18 +29,18 @@ There are 2 steps to insert WaveDrom diagrams directly into your page:
   { name: "wire", wave: "0.1..0." },
 ]}
 </script>
-}}}
+```
 
-Script will find all {{{<script type="WaveDrom">}}} instances and insert timing diagram at that point.
+Script will find all ``<script type="WaveDrom">`` instances and insert timing diagram at that point.
 
-[http://jsbin.com/uderuw/3/ jsbin] [http://jsfiddle.net/H7nBn/1/ jsfiddle]
+[jsbin](http://jsbin.com/uderuw/3/) [jsfiddle](http://jsfiddle.net/H7nBn/1/)
 
-= Presentation engines =
-== impress.js ==
+## Presentation engines
+### impress.js
 
-http://wavedrom.googlecode.com/svn/trunk/impress.html
+(http://wavedrom.googlecode.com/svn/trunk/impress.html)
 
 
-= Blogs & Wikis =
+## Blogs & Wikis
 
-Blogger integration: http://wavedrom.blogspot.com/2011/08/wavedrom-digital-timing-diagram-in-your.html
+Blogger integration: (http://wavedrom.blogspot.com/2011/08/wavedrom-digital-timing-diagram-in-your.html)
