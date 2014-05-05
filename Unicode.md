@@ -1,6 +1,6 @@
 ## Intro
 
-WaveDrom supports Unicode characters for text labels. We have found some of them to be useful for diagram annotation. Just copy/paste them into your WaveJSON.
+WaveDrom supports Unicode characters for text labels. We have found some of them to be useful for diagram annotation. Just copy/paste them into your [[WaveJSON]].
 
 ## Subscripts and Superscripts
 
