@@ -1,21 +1,19 @@
-#summary application icons for different purposes
+## Chrome App Icon
 
-=Chrome App Icon=
-
-[http://code.google.com/chrome/webstore/docs/images.html Guidelines]
+[Guidelines](http://code.google.com/chrome/webstore/docs/images.html)
 
 128x128 icon with 96x96 body
 
-=Google Code Icon=
+## Google Code Icon
 
-PNG: https://wavedrom.googlecode.com/svn/trunk/images/logo.png
+PNG: ![alt text](https://github.com/drom/wavedrom/raw/master/images/logo.png "logo")
 
-PNG 128x128: https://wavedrom.googlecode.com/svn/trunk/images/icon_128.png
+PNG 128x128: ![alt text](https://github.com/drom/wavedrom/raw/master/images/icon_128.png "logo")
 
-SVG: https://wavedrom.googlecode.com/svn/trunk/images/logo.svg
+SVG: ![alt text](https://github.com/drom/wavedrom/raw/master/images/logo.svg "logo")
 
-=Favicon=
+## Favicon
 
-ICO: https://wavedrom.googlecode.com/svn/trunk/images/favicon.ico
+ICO: ![alt text](https://github.com/drom/wavedrom/raw/master/images/favicon.ico "logo")
 
-PNG: https://wavedrom.googlecode.com/svn/trunk/images/favicon.png
+PNG: ![alt text](https://github.com/drom/wavedrom/raw/master/images/favicon.png "logo")
