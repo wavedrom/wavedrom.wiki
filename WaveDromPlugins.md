@@ -9,8 +9,8 @@ There are 3 steps to insert [[WaveDrom]] diagrams directly into your page:
  1) Put following line into your HTML page ```<header>``` or ```<body>```:
 
 ```html
-<script src="http://wavedrom.googlecode.com/svn/trunk/skins/default.js" type="text/javascript"></script>
-<script src="http://wavedrom.googlecode.com/svn/trunk/WaveDrom.js" type="text/javascript"></script>
+<script src="http://wavedrom.com/skins/default.js" type="text/javascript"></script>
+<script src="http://wavedrom.com/wavedrom.min.js" type="text/javascript"></script>
 ```
 
  2) Set ``onload`` event for HTML body.
