@@ -38,7 +38,7 @@ Script will find all ``<script type="WaveDrom">`` instances and insert timing di
 ## Presentation engines
 ### impress.js
 
-(http://wavedrom.googlecode.com/svn/trunk/impress.html)
+(http://wavedrom.com/impress.html)
 
 
 ## Blogs & Wikis
